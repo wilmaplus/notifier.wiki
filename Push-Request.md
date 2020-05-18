@@ -1,7 +1,3 @@
-_Push Request_
-
-***
-
 This method starts performing routines that are defined in `notifier.py`
 
 ##### Request details:
