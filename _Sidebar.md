@@ -1,1 +1,3 @@
-* [(POST): Push Request](https://github.com/developerfromjokela/wilmaplus-notifier/wiki/Push-Request)
+* [Installation guide](https://github.com/developerfromjokela/wilmaplus-notifier/wiki/Installation)
+* REST API Documentation
+  * [(POST): Push Request](https://github.com/developerfromjokela/wilmaplus-notifier/wiki/Push-Request)
