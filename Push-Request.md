@@ -23,6 +23,7 @@ Wilma Session is a cookie (`Wilma2SID=f91a3ffb7ecf9d9db622a485338cb646;`). API n
 ````
 
 #### Error Response:
+i.e. `500 Internal Server error` or `400 Bad Request`
 ````
 {
     "status": false,
